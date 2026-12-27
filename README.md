@@ -1,6 +1,6 @@
 # Summer 2027 Tech, AI & Quant Internships (Verified Daily)
 
-> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2026-12-27 08:54 UTC`  
+> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2026-12-27 09:40 UTC`  
 > Tracking **1,954 verified active roles** across **724 direct employers** · Disclosed hourly pay median: **$45.5/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
 
 ## Quick Browse & Feeds
