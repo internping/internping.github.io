@@ -1,18 +1,20 @@
 # Summer 2027 Tech, AI & Quant Internships (Verified Daily)
 
-> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2026-12-27 09:40 UTC`  
-> Tracking **1,954 verified active roles** across **724 direct employers** · Disclosed hourly pay median: **$45.5/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
+> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2026-12-27 14:57 UTC`  
+> Tracking **1,936 verified active roles** across **725 direct employers** · Disclosed hourly pay median: **$45.5/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
 
 ## Quick Browse & Feeds
 - 🌐 **[Full Filterable Radar (F-1 / H-1B / Pay Floors / Skills)](https://internping.com/)**
 - 🤖 **[AI & ML Internships](https://internping.com/categories/ai-ml-intern)** · 📈 **[Quant Internships](https://internping.com/categories/quant-intern)** · 💻 **[SWE Internships](https://internping.com/categories/swe-intern)**
 - 📡 **[Live RSS 2.0 Feed (Discord / Slack / Readers)](https://internping.com/api/rss)**
-- 🧩 **[Embed Live Pay Badge & Widget](https://internping.com/embed)**
+- 🧩 **[Embed Live Pay Badge & Widget](https://internping.com/api/embed)**
+- 🌱 **[Stripe Climate Member (0.5% Carbon Removal)](https://climate.stripe.com/kxfAa9)**
 
 ## Latest 25 Verified Openings
 
 | Company | Role | Location | Pay | Visa / Sponsorship |
 | :--- | :--- | :--- | :--- | :--- |
+| **CLEAR** | [Conversational AI & Member Experience Intern](https://internping.com/jobs/6813) | NYC | $26 / hr | Check JD |
 | **Hubbell** | [Test Engineering Intern](https://internping.com/jobs/6805) | St. Louis, MO | Disclosed in JD | Check JD |
 | **Teleflex** | [Software Engineer Intern](https://internping.com/jobs/6804) | Morrisville, NC | Disclosed in JD | Check JD |
 | **Ayar Labs** | [Optical Packaging Intern - Optical Validation & Statistical Analysis](https://internping.com/jobs/6803) | San Jose, CA | Disclosed in JD | Check JD |
@@ -37,7 +39,6 @@
 | **Canadian National Railway** | [Railcar Productivity Intern - Network Operations](https://internping.com/jobs/6763) | Canada | Disclosed in JD | Check JD |
 | **Canadian National Railway** | [Market Analyst Automotive Intern](https://internping.com/jobs/6762) | Canada | Disclosed in JD | Check JD |
 | **Chiesi** | [Data Science & Analytics Intern](https://internping.com/jobs/6761) | Boston, MA | Disclosed in JD | Check JD |
-| **Chiesi** | [Compliance Analyst Intern](https://internping.com/jobs/6760) | Cary, NC | Disclosed in JD | Check JD |
 
 ---
 *Data verified daily from official employer APIs and public ATS endpoints. View all active postings and historical H-1B benchmarks at [internping.com](https://internping.com/).*

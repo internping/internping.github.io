@@ -57,7 +57,8 @@ def main() -> None:
 - 🌐 **[Full Filterable Radar (F-1 / H-1B / Pay Floors / Skills)](https://internping.com/)**
 - 🤖 **[AI & ML Internships](https://internping.com/categories/ai-ml-intern)** · 📈 **[Quant Internships](https://internping.com/categories/quant-intern)** · 💻 **[SWE Internships](https://internping.com/categories/swe-intern)**
 - 📡 **[Live RSS 2.0 Feed (Discord / Slack / Readers)](https://internping.com/api/rss)**
-- 🧩 **[Embed Live Pay Badge & Widget](https://internping.com/embed)**
+- 🧩 **[Embed Live Pay Badge & Widget](https://internping.com/api/embed)**
+- 🌱 **[Stripe Climate Member (0.5% Carbon Removal)](https://climate.stripe.com/kxfAa9)**
 
 ## Latest 25 Verified Openings
 
@@ -99,6 +100,8 @@ def main() -> None:
     <a href="https://internping.com/companies/nvidia">NVIDIA</a>
     <a href="https://internping.com/companies/microsoft">Microsoft</a>
     <a href="https://internping.com/api/rss">RSS Feed</a>
+    <a href="https://internping.com/api/embed">Embed Badge</a>
+    <a href="https://climate.stripe.com/kxfAa9">Stripe Climate</a>
   </div>
   <table>
     <thead><tr><th>Company</th><th>Role</th><th>Location</th><th>Pay</th><th>Visa</th></tr></thead>
