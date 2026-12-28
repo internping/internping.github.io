@@ -1,7 +1,7 @@
 # Summer 2027 Tech, AI & Quant Internships (Verified Daily)
 
-> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2026-12-27 17:23 UTC`  
-> Tracking **1,936 verified active roles** across **725 direct employers** · Disclosed hourly pay median: **$45.5/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
+> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2026-12-28 21:29 UTC`  
+> Tracking **1,939 verified active roles** across **729 direct employers** · Disclosed hourly pay median: **$45.5/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
 
 ## Quick Browse & Feeds
 - 🌐 **[Full Filterable Radar (F-1 / H-1B / Pay Floors / Skills)](https://internping.com/)**
@@ -14,31 +14,31 @@
 
 | Company | Role | Location | Pay | Visa / Sponsorship |
 | :--- | :--- | :--- | :--- | :--- |
+| **Plymouth Rock Assurance** | [Data Science Intern](https://internping.com/jobs/6846) | Boston, MA | Disclosed in JD | Check JD |
+| **Geronimo Power** | [Meteorology Performance Analysis Intern](https://internping.com/jobs/6845) | Bloomington, MN | Disclosed in JD | Check JD |
+| **OceanFirst Bank** | [Data and Engineering Intern - Data and Engineering](https://internping.com/jobs/6844) | Red Bank, NJ | Disclosed in JD | Check JD |
+| **OceanFirst Bank** | [Department Intern - Data and Engineering](https://internping.com/jobs/6843) | Red Bank, NJ | Disclosed in JD | Check JD |
+| **Beech-Nut Nutrition Company** | [Category and Business Analytics Intern - Sales](https://internping.com/jobs/6842) | New Jersey, Amsterdam, NY | Disclosed in JD | Check JD |
+| **Beech-Nut Nutrition Company** | [Engineering Co-op](https://internping.com/jobs/6841) | Amsterdam, NY | Disclosed in JD | Check JD |
+| **RouteOne** | [Business Intelligence Intern](https://internping.com/jobs/6840) | Farmington Hills, MI | Disclosed in JD | Check JD |
+| **Bank of Montreal** | [Business Analyst Co-op Intern - Summer 2027, 4 Months](https://internping.com/jobs/6839) | Toronto, ON, Canada | Disclosed in JD | Check JD |
+| **Bank of Montreal** | [Agile Center of Excellence Co-op Intern](https://internping.com/jobs/6838) | Toronto, ON, Canada | Disclosed in JD | Check JD |
+| **Milwaukee Bucks** | [Business Strategy & Analytics Intern](https://internping.com/jobs/6837) | Milwaukee, WI | Disclosed in JD | Check JD |
+| **Bank of Montreal** | [Product Associate Co-op Intern](https://internping.com/jobs/6836) | Toronto, ON, Canada | Disclosed in JD | Check JD |
+| **Bank of Montreal** | [Product and Strategy Intern Co-op](https://internping.com/jobs/6835) | Toronto, ON, Canada | Disclosed in JD | Check JD |
+| **RouteOne** | [Software Engineer Intern - Java](https://internping.com/jobs/6834) | Farmington Hills, MI | Disclosed in JD | Check JD |
+| **RouteOne** | [Software Engineer Intern](https://internping.com/jobs/6833) | Farmington Hills, MI | Disclosed in JD | Check JD |
+| **Milwaukee Bucks** | [Digital Platforms Developer Intern](https://internping.com/jobs/6832) | Milwaukee, WI | Disclosed in JD | Check JD |
+| **Adobe** | [2027 Intern - FP&A Finance & Reporting](https://internping.com/jobs/6831) | San Jose | $25 - $30 / hr | Check JD |
+| **CLEAR** | [Product Intern](https://internping.com/jobs/6820) | NYC | $45 / hr | Check JD |
+| **CLEAR** | [Product Intern - Travel](https://internping.com/jobs/6819) | NYC | $45 / hr | Check JD |
+| **CLEAR** | [Engineering Intern](https://internping.com/jobs/6818) | NYC | $50 / hr | Check JD |
+| **Rockwell Automation** | [Consulting Analyst Intern (LCS)](https://internping.com/jobs/6817) | Colorado, United States | Disclosed in JD | explicitly_restricted |
 | **CLEAR** | [Conversational AI & Member Experience Intern](https://internping.com/jobs/6813) | NYC | $26 / hr | Check JD |
 | **Hubbell** | [Test Engineering Intern](https://internping.com/jobs/6805) | St. Louis, MO | Disclosed in JD | Check JD |
 | **Teleflex** | [Software Engineer Intern](https://internping.com/jobs/6804) | Morrisville, NC | Disclosed in JD | Check JD |
 | **Ayar Labs** | [Optical Packaging Intern - Optical Validation & Statistical Analysis](https://internping.com/jobs/6803) | San Jose, CA | Disclosed in JD | Check JD |
 | **Ayar Labs** | [Photonics Design Intern - Advanced Filter Design](https://internping.com/jobs/6802) | San Jose, CA | Disclosed in JD | Check JD |
-| **Ayar Labs** | [Photonic Device Design Intern](https://internping.com/jobs/6801) | San Jose, CA | Disclosed in JD | Check JD |
-| **Ayar Labs** | [Experimentalist Intern - Lasers and Opto-electronic System](https://internping.com/jobs/6800) | San Jose, CA | Disclosed in JD | Check JD |
-| **Ayar Labs** | [Semiconductor Laser Modeling and Characterization Intern](https://internping.com/jobs/6799) | San Jose, CA | Disclosed in JD | Check JD |
-| **Ayar Labs** | [Photonics Design Intern - Multiphysics Design](https://internping.com/jobs/6798) | San Jose, CA | Disclosed in JD | Check JD |
-| **Rocketdyne** | [Electrical Engineer Intern](https://internping.com/jobs/6797) | Mason, OH | Disclosed in JD | Check JD |
-| **Teradyne** | [Mixed-Signal and Analog Circuit Design Engineer Intern](https://internping.com/jobs/6796) | Agoura Hills, CA | Disclosed in JD | Check JD |
-| **STMicroelectronics** | [Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering](https://internping.com/jobs/6795) | Edinburgh, UK | Disclosed in JD | Check JD |
-| **STMicroelectronics** | [Metasurface Spectrometer Proof of Concept Intern - Techno Character. & Modeling](https://internping.com/jobs/6794) | Edinburgh, UK | Disclosed in JD | Check JD |
-| **STMicroelectronics** | [Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development](https://internping.com/jobs/6793) | Carmel, IN | Disclosed in JD | Check JD |
-| **Mativ Holdings** | [Data Science and Business Analytics Intern](https://internping.com/jobs/6771) | Alpharetta, GA | Disclosed in JD | Check JD |
-| **EssilorLuxottica** | [Business Transformation & Analytics Intern](https://internping.com/jobs/6770) | Mason, OH | Disclosed in JD | Check JD |
-| **EssilorLuxottica** | [Claims Operations Strategy & Innovation Intern](https://internping.com/jobs/6769) | Mason, OH | Disclosed in JD | Check JD |
-| **Sephora** | [Ecommerce Engineer Intern](https://internping.com/jobs/6768) | SF | Disclosed in JD | Check JD |
-| **Sephora** | [AI Analyst Intern - Merchandising](https://internping.com/jobs/6767) | SF | Disclosed in JD | Check JD |
-| **Sephora** | [Applied AI & Automation Intern](https://internping.com/jobs/6766) | SF | Disclosed in JD | Check JD |
-| **Aecon Group** | [GIS Analyst Co-op](https://internping.com/jobs/6765) | Toronto, ON, Canada | Disclosed in JD | Check JD |
-| **Canadian National Railway** | [Energy Management Intern - Network Operations](https://internping.com/jobs/6764) | Canada | Disclosed in JD | Check JD |
-| **Canadian National Railway** | [Railcar Productivity Intern - Network Operations](https://internping.com/jobs/6763) | Canada | Disclosed in JD | Check JD |
-| **Canadian National Railway** | [Market Analyst Automotive Intern](https://internping.com/jobs/6762) | Canada | Disclosed in JD | Check JD |
-| **Chiesi** | [Data Science & Analytics Intern](https://internping.com/jobs/6761) | Boston, MA | Disclosed in JD | Check JD |
 
 ---
 *Data verified daily from official employer APIs and public ATS endpoints. View all active postings and historical H-1B benchmarks at [internping.com](https://internping.com/).*
