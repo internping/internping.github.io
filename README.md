@@ -1,7 +1,7 @@
 # Summer 2027 Tech, AI & Quant Internships (Verified Daily)
 
-> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2026-12-28 21:29 UTC`  
-> Tracking **1,939 verified active roles** across **729 direct employers** · Disclosed hourly pay median: **$45.5/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
+> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2026-12-29 18:50 UTC`  
+> Tracking **1,960 verified active roles** across **752 direct employers** · Disclosed hourly pay median: **$45.3/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
 
 ## Quick Browse & Feeds
 - 🌐 **[Full Filterable Radar (F-1 / H-1B / Pay Floors / Skills)](https://internping.com/)**
@@ -14,31 +14,31 @@
 
 | Company | Role | Location | Pay | Visa / Sponsorship |
 | :--- | :--- | :--- | :--- | :--- |
-| **Plymouth Rock Assurance** | [Data Science Intern](https://internping.com/jobs/6846) | Boston, MA | Disclosed in JD | Check JD |
-| **Geronimo Power** | [Meteorology Performance Analysis Intern](https://internping.com/jobs/6845) | Bloomington, MN | Disclosed in JD | Check JD |
-| **OceanFirst Bank** | [Data and Engineering Intern - Data and Engineering](https://internping.com/jobs/6844) | Red Bank, NJ | Disclosed in JD | Check JD |
-| **OceanFirst Bank** | [Department Intern - Data and Engineering](https://internping.com/jobs/6843) | Red Bank, NJ | Disclosed in JD | Check JD |
-| **Beech-Nut Nutrition Company** | [Category and Business Analytics Intern - Sales](https://internping.com/jobs/6842) | New Jersey, Amsterdam, NY | Disclosed in JD | Check JD |
-| **Beech-Nut Nutrition Company** | [Engineering Co-op](https://internping.com/jobs/6841) | Amsterdam, NY | Disclosed in JD | Check JD |
-| **RouteOne** | [Business Intelligence Intern](https://internping.com/jobs/6840) | Farmington Hills, MI | Disclosed in JD | Check JD |
-| **Bank of Montreal** | [Business Analyst Co-op Intern - Summer 2027, 4 Months](https://internping.com/jobs/6839) | Toronto, ON, Canada | Disclosed in JD | Check JD |
-| **Bank of Montreal** | [Agile Center of Excellence Co-op Intern](https://internping.com/jobs/6838) | Toronto, ON, Canada | Disclosed in JD | Check JD |
-| **Milwaukee Bucks** | [Business Strategy & Analytics Intern](https://internping.com/jobs/6837) | Milwaukee, WI | Disclosed in JD | Check JD |
-| **Bank of Montreal** | [Product Associate Co-op Intern](https://internping.com/jobs/6836) | Toronto, ON, Canada | Disclosed in JD | Check JD |
-| **Bank of Montreal** | [Product and Strategy Intern Co-op](https://internping.com/jobs/6835) | Toronto, ON, Canada | Disclosed in JD | Check JD |
-| **RouteOne** | [Software Engineer Intern - Java](https://internping.com/jobs/6834) | Farmington Hills, MI | Disclosed in JD | Check JD |
-| **RouteOne** | [Software Engineer Intern](https://internping.com/jobs/6833) | Farmington Hills, MI | Disclosed in JD | Check JD |
-| **Milwaukee Bucks** | [Digital Platforms Developer Intern](https://internping.com/jobs/6832) | Milwaukee, WI | Disclosed in JD | Check JD |
-| **Adobe** | [2027 Intern - FP&A Finance & Reporting](https://internping.com/jobs/6831) | San Jose | $25 - $30 / hr | Check JD |
-| **CLEAR** | [Product Intern](https://internping.com/jobs/6820) | NYC | $45 / hr | Check JD |
-| **CLEAR** | [Product Intern - Travel](https://internping.com/jobs/6819) | NYC | $45 / hr | Check JD |
-| **CLEAR** | [Engineering Intern](https://internping.com/jobs/6818) | NYC | $50 / hr | Check JD |
-| **Rockwell Automation** | [Consulting Analyst Intern (LCS)](https://internping.com/jobs/6817) | Colorado, United States | Disclosed in JD | explicitly_restricted |
-| **CLEAR** | [Conversational AI & Member Experience Intern](https://internping.com/jobs/6813) | NYC | $26 / hr | Check JD |
-| **Hubbell** | [Test Engineering Intern](https://internping.com/jobs/6805) | St. Louis, MO | Disclosed in JD | Check JD |
-| **Teleflex** | [Software Engineer Intern](https://internping.com/jobs/6804) | Morrisville, NC | Disclosed in JD | Check JD |
-| **Ayar Labs** | [Optical Packaging Intern - Optical Validation & Statistical Analysis](https://internping.com/jobs/6803) | San Jose, CA | Disclosed in JD | Check JD |
-| **Ayar Labs** | [Photonics Design Intern - Advanced Filter Design](https://internping.com/jobs/6802) | San Jose, CA | Disclosed in JD | Check JD |
+| **General Atomics** | [Undergraduate Intern - Technical](https://internping.com/jobs/6938) | Fredericksburg, VA | Disclosed in JD | Check JD |
+| **BAE Systems** | [Technical Intern 2](https://internping.com/jobs/6937) | United States | Disclosed in JD | Check JD |
+| **BAE Systems** | [Software Engineer 2 Intern](https://internping.com/jobs/6936) | Wayne, NJ | Disclosed in JD | Check JD |
+| **Redwire** | [Software Engineer Intern](https://internping.com/jobs/6935) | Centennial, CO | Disclosed in JD | Check JD |
+| **ALTREN AI** | [AI Data Science Intern](https://internping.com/jobs/6934) | Santa Monica, CA | Disclosed in JD | Check JD |
+| **Mobius Logic** | [Computational Research & Autonomous Systems Intern](https://internping.com/jobs/6929) | Remote in USA | Disclosed in JD | Check JD |
+| **Boston Children's Hospital** | [Research Data Quality Intern - College COACH Program](https://internping.com/jobs/6928) | Boston, MA | Disclosed in JD | Check JD |
+| **Boston Children's Hospital** | [People Analytics Intern](https://internping.com/jobs/6927) | Boston, MA | Disclosed in JD | Check JD |
+| **Boston Children's Hospital** | [Clinical Informatics Intern](https://internping.com/jobs/6926) | Boston, MA | Disclosed in JD | Check JD |
+| **Boston Children's Hospital** | [Machine Learning in Brain Image Analysis Intern - COACH College](https://internping.com/jobs/6925) | Boston, MA | Disclosed in JD | Check JD |
+| **Boston Children's Hospital** | [AI + Healthcare Intern - COACH College Program](https://internping.com/jobs/6924) | Boston, MA | Disclosed in JD | Check JD |
+| **Cologix** | [Business Intelligence & Data Analytics Intern](https://internping.com/jobs/6923) | Ashburn, VA, Columbus, OH, Denver, CO | $23 / hr | Check JD |
+| **Port Authority NY NJ** | [Summer Intern - E-ZPass Customer Service & Data Analytics](https://internping.com/jobs/6922) | NYC | Disclosed in JD | Check JD |
+| **Archer Daniels Midland** | [Power BI & Database Management Intern](https://internping.com/jobs/6921) | Decatur, IL | Disclosed in JD | Check JD |
+| **Archer Daniels Midland** | [Audit Data Analytics Intern](https://internping.com/jobs/6920) | Decatur, IL | Disclosed in JD | Check JD |
+| **ALTREN AI** | [AI Data Science Intern - Simulation Optimization and Reinforcement Learning](https://internping.com/jobs/6919) | Santa Monica, CA | Disclosed in JD | Check JD |
+| **Codal** | [Full Stack Software Engineer Intern](https://internping.com/jobs/6913) | Chicago, IL | Disclosed in JD | Check JD |
+| **Boston Children's Hospital** | [Innovation Intern - COACH College Program](https://internping.com/jobs/6912) | Boston, MA | Disclosed in JD | Check JD |
+| **Boston Children's Hospital** | [Software Engineer Intern](https://internping.com/jobs/6911) | Boston, MA | Disclosed in JD | Check JD |
+| **Cologix** | [Data Center AI and Software Development Intern](https://internping.com/jobs/6910) | Columbus, OH | $23 / hr | Check JD |
+| **General Atomics** | [Undergraduate Intern - Technical](https://internping.com/jobs/6909) | Charlottesville, VA | Disclosed in JD | Check JD |
+| **General Atomics** | [Undergraduate Intern - Technical](https://internping.com/jobs/6908) | United States | Disclosed in JD | Check JD |
+| **General Atomics** | [Undergraduate Intern - Technical](https://internping.com/jobs/6907) | Tyngsborough, MA | Disclosed in JD | Check JD |
+| **BAE Systems** | [Software Engineer 1 Intern](https://internping.com/jobs/6906) | United States | Disclosed in JD | Check JD |
+| **BAE Systems** | [Technical Intern 3](https://internping.com/jobs/6905) | Fort Wayne, IN | Disclosed in JD | Check JD |
 
 ---
 *Data verified daily from official employer APIs and public ATS endpoints. View all active postings and historical H-1B benchmarks at [internping.com](https://internping.com/).*
