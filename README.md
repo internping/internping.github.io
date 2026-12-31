@@ -1,7 +1,7 @@
 # Summer 2027 Tech, AI & Quant Internships (Verified Daily)
 
-> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2026-12-30 23:16 UTC`  
-> Tracking **1,978 verified active roles** across **759 direct employers** · Disclosed hourly pay median: **$45.4/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
+> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2026-12-31 18:43 UTC`  
+> Tracking **1,977 verified active roles** across **761 direct employers** · Disclosed hourly pay median: **$45/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
 
 ## Quick Browse & Feeds
 - 🌐 **[Full Filterable Radar (F-1 / H-1B / Pay Floors / Skills)](https://internping.com/)**
@@ -14,31 +14,31 @@
 
 | Company | Role | Location | Pay | Visa / Sponsorship |
 | :--- | :--- | :--- | :--- | :--- |
-| **Moog** | [Software Engineer Intern](https://internping.com/jobs/7000) | Torrance, CA | Disclosed in JD | Check JD |
-| **SIG SAUER** | [Electrical Engineering Intern](https://internping.com/jobs/6999) | Exeter, NH | Disclosed in JD | Check JD |
-| **Bank of Montreal** | [Business Analyst Co-op Intern - Data and Change Management](https://internping.com/jobs/6996) | Toronto, ON, Canada | Disclosed in JD | Check JD |
-| **Haemonetics** | [Service Org Analytics Intern](https://internping.com/jobs/6995) | Boston, MA | Disclosed in JD | Check JD |
-| **DC Water** | [Summer Intern - IT-Data and Analytics](https://internping.com/jobs/6994) | Washington, DC | Disclosed in JD | Check JD |
-| **DC Water** | [Summer Intern - Pumping Data Analytics](https://internping.com/jobs/6993) | Washington, DC | Disclosed in JD | Check JD |
-| **DC Water** | [Summer Intern - LFDC Inventory Data](https://internping.com/jobs/6992) | Washington, DC | Disclosed in JD | Check JD |
-| **DC Water** | [Facilities Asset Data Analytics Intern](https://internping.com/jobs/6991) | Washington, DC | Disclosed in JD | Check JD |
-| **DC Water** | [Engineering and Technical Services Planning Intern - Multiple Teams](https://internping.com/jobs/6990) | Washington, DC | Disclosed in JD | Check JD |
-| **DC Water** | [Water Infrastructure Intern](https://internping.com/jobs/6989) | Washington, DC | Disclosed in JD | Check JD |
-| **DC Water** | [Summer Intern - Innovation](https://internping.com/jobs/6988) | Washington, DC | Disclosed in JD | Check JD |
-| **DC Water** | [Summer Intern - Operations Asset Management](https://internping.com/jobs/6987) | Washington, DC | Disclosed in JD | Check JD |
-| **DC Water** | [Summer Intern Project Management Information Systems Analyst](https://internping.com/jobs/6986) | Washington, DC | Disclosed in JD | Check JD |
-| **DC Water** | [GIS Intern - GIS](https://internping.com/jobs/6985) | Washington, DC | Disclosed in JD | Check JD |
-| **DC Water** | [Water Infrastructure Intern - Water Infrastructure](https://internping.com/jobs/6984) | Washington, DC | Disclosed in JD | Check JD |
-| **Green Bay Packaging** | [Data Analytics Intern](https://internping.com/jobs/6983) | Green Bay, WI | Disclosed in JD | Check JD |
-| **Muon Space** | [Product Management Intern - Information Systems](https://internping.com/jobs/6981) | San Jose, CA | $40 / hr | explicitly_restricted |
-| **Haemonetics** | [Software Development Intern - R&D](https://internping.com/jobs/6980) | Boston, MA | Disclosed in JD | Check JD |
-| **Terac** | [Engineering Intern](https://internping.com/jobs/6979) | SF | $90 / hr | Check JD |
-| **United Airlines** | [Digital Technology Intern](https://internping.com/jobs/6978) | Houston, TX, Chicago, IL | $30 / hr | Check JD |
-| **Rocket Lab Corporation** | [Information Systems Intern](https://internping.com/jobs/6977) | Albuquerque, NM | Disclosed in JD | explicitly_restricted |
-| **Loop** | [AI Software Engineer Intern](https://internping.com/jobs/6973) | SF | Disclosed in JD | Check JD |
-| **Loop** | [AI Software Engineer Intern](https://internping.com/jobs/6972) | NYC | Disclosed in JD | Check JD |
-| **Loop** | [AI Software Engineer Intern](https://internping.com/jobs/6971) | Chicago, IL | Disclosed in JD | Check JD |
-| **Bosch** | [Internship in International Mobility - Digitalization & Analytics](https://internping.com/jobs/6970) | Bayan Lepas, Pulau Pinang, Malaysia | Disclosed in JD | Check JD |
+| **Kinetic Vision** | [Firmware Embedded Co-op](https://internping.com/jobs/7040) | Cincinnati, OH | Disclosed in JD | Check JD |
+| **Kinetic Vision** | [Hardware Embedded Co-op](https://internping.com/jobs/7039) | Cincinnati, OH | Disclosed in JD | Check JD |
+| **Idaho National Laboratory** | [Radiation-Hardened Electronics Simulation Intern](https://internping.com/jobs/7038) | Idaho Falls, ID | Disclosed in JD | Check JD |
+| **Idaho National Laboratory** | [Embedded Software Engineer Intern](https://internping.com/jobs/7037) | Idaho Falls, ID | Disclosed in JD | Check JD |
+| **Tesla** | [Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain](https://internping.com/jobs/7036) | Palo Alto, CA, Fremont, CA | Disclosed in JD | Check JD |
+| **Nuro** | [Embedded Software Engineer Intern](https://internping.com/jobs/7035) | Mountain View, CA | Disclosed in JD | Check JD |
+| **Dalio Family Office** | [IT Data Intern - Summer 2027](https://internping.com/jobs/7032) | Westport, CT | $20 / hr | explicitly_restricted |
+| **Dalio Family Office** | [Knowledge Engineer Intern](https://internping.com/jobs/7031) | Westport, CT | $20 / hr | explicitly_restricted |
+| **Genmab** | [US Market Data & Technology Intern](https://internping.com/jobs/7030) | Princeton, NJ | Disclosed in JD | Check JD |
+| **Genmab** | [Data Engineer and Analyst Intern - Databricks](https://internping.com/jobs/7029) | Princeton, NJ | Disclosed in JD | Check JD |
+| **Kinetic Vision** | [Machine Learning and Data Engineering Co-op](https://internping.com/jobs/7028) | Cincinnati, OH | Disclosed in JD | Check JD |
+| **CAPITAL Services** | [Data Scientist Intern](https://internping.com/jobs/7027) | Sioux Falls, SD | Disclosed in JD | Check JD |
+| **Brooks Running** | [Run Research Data Science Intern](https://internping.com/jobs/7026) | Seattle, WA | Disclosed in JD | Check JD |
+| **Brooks Running** | [AI and Data Innovation Intern](https://internping.com/jobs/7025) | Seattle, WA | Disclosed in JD | Check JD |
+| **Brooks Running** | [AI & Data Innovation Intern](https://internping.com/jobs/7024) | Seattle, WA | Disclosed in JD | Check JD |
+| **The Kresge Foundation** | [Information Technology Intern](https://internping.com/jobs/7023) | Troy, MI | Disclosed in JD | Check JD |
+| **U.S. Venture** | [Data Analytics Engineer Intern](https://internping.com/jobs/7022) | Green Bay, WI | Disclosed in JD | Check JD |
+| **Idaho National Laboratory** | [NRIC SI Solutions Intern](https://internping.com/jobs/7021) | Idaho Falls, ID | Disclosed in JD | Check JD |
+| **Microsoft** | [Research Intern - Large Language Model Foundations](https://internping.com/jobs/7020) | Redmond, WA | Disclosed in JD | Check JD |
+| **Brooks Running** | [Footwear Product Line Management Intern](https://internping.com/jobs/7019) | Seattle, WA | Disclosed in JD | Check JD |
+| **TE Connectivity** | [Product Manager Intern](https://internping.com/jobs/7018) | Middletown, PA | Disclosed in JD | Check JD |
+| **Genmab** | [Clinical Biomarker Data Analytics Intern](https://internping.com/jobs/7011) | Princeton, NJ | Disclosed in JD | Check JD |
+| **Kinetic Vision** | [Engineering Applications Development Co-op](https://internping.com/jobs/7010) | Cincinnati, OH | Disclosed in JD | Check JD |
+| **Kinetic Vision** | [Interactive Applications Development Co-op](https://internping.com/jobs/7009) | Cincinnati, OH | Disclosed in JD | Check JD |
+| **Kinetic Vision** | [Web and Cloud Co-op](https://internping.com/jobs/7008) | Cincinnati, OH | Disclosed in JD | Check JD |
 
 ---
 *Data verified daily from official employer APIs and public ATS endpoints. View all active postings and historical H-1B benchmarks at [internping.com](https://internping.com/).*
