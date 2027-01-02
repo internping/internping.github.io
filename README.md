@@ -1,7 +1,7 @@
 # Summer 2027 Tech, AI & Quant Internships (Verified Daily)
 
-> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2027-01-01 18:51 UTC`  
-> Tracking **1,888 verified active roles** across **738 direct employers** · Disclosed hourly pay median: **$45/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
+> Live open mirror powered by **[InternPing](https://internping.com/)** · Last refreshed: `2027-01-02 17:24 UTC`  
+> Tracking **1,869 verified active roles** across **729 direct employers** · Disclosed hourly pay median: **$44.5/hr** · 100% ATS-verified dead-link pruning · USCIS FY2020–FY2025 H-1B sponsorship context.
 
 ## Quick Browse & Feeds
 - 🌐 **[Full Filterable Radar (F-1 / H-1B / Pay Floors / Skills)](https://internping.com/)**
@@ -14,6 +14,17 @@
 
 | Company | Role | Location | Pay | Visa / Sponsorship |
 | :--- | :--- | :--- | :--- | :--- |
+| **Adobe** | [2027 Intern - Applied and Research Scientist/Engineer](https://internping.com/jobs/7081) | San Jose | $45 - $61 / hr | Check JD |
+| **Adobe** | [2027 Intern - Media & Editorial Generalist](https://internping.com/jobs/7080) | San Francisco | $25 - $30 / hr | Check JD |
+| **Adobe** | [2027 Intern - Software Engineer](https://internping.com/jobs/7079) | San Jose | $38 - $51 / hr | Check JD |
+| **Dollar Tree** | [Supply Chain Intern - Engineering & Analytics](https://internping.com/jobs/7075) | Chesapeake, VA | Disclosed in JD | Check JD |
+| **Dollar Tree** | [Merchandising Intern Co-op - Advanced Analytics](https://internping.com/jobs/7074) | Chesapeake, VA | Disclosed in JD | Check JD |
+| **ASTM International** | [Additive Manufacturing Data Analyst Intern](https://internping.com/jobs/7073) | West Conshohocken, PA, United States | Disclosed in JD | Check JD |
+| **ASTM International** | [Publishing Analyst Intern](https://internping.com/jobs/7072) | West Conshohocken, PA, United States | Disclosed in JD | Check JD |
+| **ASTM International** | [Additive Manufacturing Materials Data Intern](https://internping.com/jobs/7071) | West Conshohocken, PA, United States | Disclosed in JD | Check JD |
+| **ASTM International** | [Product Management Intern](https://internping.com/jobs/7070) | Remote in USA | Disclosed in JD | Check JD |
+| **The Church of Jesus Christ of Latter-day Saints** | [Product Management Technical Intern](https://internping.com/jobs/7069) | Riverton, UT | Disclosed in JD | Check JD |
+| **The Church of Jesus Christ of Latter-day Saints** | [Software Engineer Technical Intern](https://internping.com/jobs/7068) | Riverton, UT, Lehi, UT | Disclosed in JD | Check JD |
 | **IBM** | [AI Native Hardware & Software Codesign Intern](https://internping.com/jobs/7065) | San Jose, CA, Yorktown Heights, NY | Disclosed in JD | Check JD |
 | **Adidas** | [AI & Automation Engineering Intern - Software Engineering](https://internping.com/jobs/7064) | Portland, OR | Disclosed in JD | Check JD |
 | **Microsoft** | [Research Intern](https://internping.com/jobs/7063) | Hong Kong SAR, Hong Kong Island, Hong Kong | Disclosed in JD | Check JD |
@@ -28,17 +39,6 @@
 | **Synopsys** | [Technical-Engineering Intern](https://internping.com/jobs/7048) | Morrisville, NC | Disclosed in JD | Check JD |
 | **Hypertherm Associates** | [Product Marketing Co-op Intern - Laser Business](https://internping.com/jobs/7047) | Lebanon, NH, Hanover, NH | Disclosed in JD | Check JD |
 | **Synopsys** | [Technical-Engineering Intern](https://internping.com/jobs/7046) | Sunnyvale, CA | Disclosed in JD | Check JD |
-| **Capital One** | [Investment Banking Summer Internship Analyst - TripleTree - Summer 2028](https://internping.com/jobs/7045) | Bloomington, MN | Disclosed in JD | explicitly_restricted |
-| **Kinetic Vision** | [Firmware Embedded Co-op](https://internping.com/jobs/7040) | Cincinnati, OH | Disclosed in JD | Check JD |
-| **Kinetic Vision** | [Hardware Embedded Co-op](https://internping.com/jobs/7039) | Cincinnati, OH | Disclosed in JD | Check JD |
-| **Idaho National Laboratory** | [Radiation-Hardened Electronics Simulation Intern](https://internping.com/jobs/7038) | Idaho Falls, ID | Disclosed in JD | Check JD |
-| **Idaho National Laboratory** | [Embedded Software Engineer Intern](https://internping.com/jobs/7037) | Idaho Falls, ID | Disclosed in JD | Check JD |
-| **Tesla** | [Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain](https://internping.com/jobs/7036) | Palo Alto, CA, Fremont, CA | Disclosed in JD | Check JD |
-| **Nuro** | [Embedded Software Engineer Intern](https://internping.com/jobs/7035) | Mountain View, CA | Disclosed in JD | Check JD |
-| **Dalio Family Office** | [IT Data Intern - Summer 2027](https://internping.com/jobs/7032) | Westport, CT | $20 / hr | explicitly_restricted |
-| **Dalio Family Office** | [Knowledge Engineer Intern](https://internping.com/jobs/7031) | Westport, CT | $20 / hr | explicitly_restricted |
-| **Genmab** | [US Market Data & Technology Intern](https://internping.com/jobs/7030) | Princeton, NJ | Disclosed in JD | Check JD |
-| **Genmab** | [Data Engineer and Analyst Intern - Databricks](https://internping.com/jobs/7029) | Princeton, NJ | Disclosed in JD | Check JD |
 
 ---
 *Data verified daily from official employer APIs and public ATS endpoints. View all active postings and historical H-1B benchmarks at [internping.com](https://internping.com/).*
